@@ -1,11 +1,16 @@
 // tracker-init.js
-import { initTracker } from "@/blocker-tracker/tracker.mjs";
+import { initTracker } from "blocker-sdk";
+
 
 if (typeof window !== "undefined") {
+
+  console.log("SDK IMPORT", initTracker);
+
+
   initTracker({
     endpoint: "http://localhost:3001/sdk/blockers",
-    apiKey: "proj_1182d73cd2aae84a",
-    environment: "staging"
+    apiKey: "proj_225d3846203db4ea",
+    environment: "development"
   });
 }
 
